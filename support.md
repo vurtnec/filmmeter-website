@@ -13,7 +13,7 @@ We're here to help you get the most out of FilmMeter. Whether you're experiencin
 ### Getting Started
 
 **Q: What devices support FilmMeter?**
-A: FilmMeter requires iOS 15.0 or later. For full functionality including LiDAR distance measurement, we recommend iPhone 12 Pro or later.
+A: On iPhone, FilmMeter requires iOS 17.0 or later. LiDAR distance measurement requires a LiDAR-equipped iPhone. For Android compatibility, see [FilmMeter on Google Play](https://play.google.com/store/apps/details?hl=en&id=com.vurtnec.camera.filmmeter).
 
 **Q: Why does FilmMeter need camera access?**
 A: Camera access is essential for FilmMeter's core functionality - reading light levels to calculate proper exposure settings. All processing is done locally on your device.
