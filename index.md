@@ -1,17 +1,19 @@
 ---
 layout: home
-title: FilmMeter - Professional Light Meter for Film Photography
+title: FilmMeter - Light Meter and Exposure Log for Film Photography
+description: FilmMeter is a light meter and exposure log for film photographers, available on iPhone and Android.
 ---
 
 <div class="hero-section">
   <h1 class="hero-title">FilmMeter</h1>
-  <p class="hero-subtitle">Professional iOS Light Meter for Film Photography</p>
-  <p class="lead">Precision meets tradition. FilmMeter combines cutting-edge machine learning with the timeless art of film photography, delivering professional-grade exposure calculations in a beautifully crafted iOS app.</p>
+  <p class="hero-subtitle">Light meter and exposure log for film photographers</p>
+  <p class="lead">Measure light, plan long exposures, and keep a record of each roll. Available on iPhone and Android.</p>
 
   <div class="hero-cta">
-    <a href="#features" class="btn btn-primary btn-large">Explore Features</a>
-    <a href="privacy-policy.md" class="btn btn-secondary btn-large">Privacy Policy</a>
+    <a href="https://apps.apple.com/us/app/filmmeter/id6753060069" class="btn btn-primary btn-large">Download on the App Store</a>
+    <a href="https://play.google.com/store/apps/details?hl=en&amp;id=com.vurtnec.camera.filmmeter" class="btn btn-secondary btn-large">Get it on Google Play</a>
   </div>
+  <p><a href="#features">Explore Features</a> · <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></p>
 </div>
 
 <div class="container">
@@ -111,18 +113,17 @@ FilmMeter isn't just another light meter app. It's a precision instrument design
 ## Technical Excellence
 
 <div class="card feature-card">
-  <h3>Platform Requirements</h3>
+  <h3>iPhone Requirements</h3>
   <ul class="no-style">
-    <li><strong>iOS 15.0 or later</strong> - Modern iOS features and performance</li>
+    <li><strong>iOS 17.0 or later</strong></li>
     <li><strong>iPhone 12 Pro or later recommended</strong> - Full LiDAR functionality</li>
     <li><strong>Camera access required</strong> - Essential for exposure measurement</li>
     <li><strong>Location services optional</strong> - Enhances metering records</li>
-    <li><strong>~50MB storage</strong> - Includes CoreML models and resources</li>
   </ul>
 </div>
 
 <div class="card feature-card">
-  <h3>Core Technologies</h3>
+  <h3>iOS Technologies</h3>
   <ul class="no-style">
     <li><strong>AVFoundation</strong> - Professional camera sensor access</li>
     <li><strong>ARKit & LiDAR</strong> - Precise distance measurement</li>
